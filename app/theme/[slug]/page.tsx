@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LinkCard } from "@/components/LinkCard";
@@ -14,6 +15,20 @@ import {
 
 export function generateStaticParams() {
   return getThemes().map((theme) => ({ slug: theme.slug }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const theme = getThemeBySlug(slug);
+  if (!theme) return {};
+  return {
+    title: theme.label,
+    description: theme.description,
+  };
 }
 
 export default async function ThemePage({

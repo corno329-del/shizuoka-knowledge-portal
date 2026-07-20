@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LinkCard } from "@/components/LinkCard";
@@ -10,6 +11,19 @@ import {
 
 export function generateStaticParams() {
   return getAllTags().map((tag) => ({ slug: encodeURIComponent(tag) }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const tag = decodeURIComponent(slug);
+  return {
+    title: `#${tag}`,
+    description: `「${tag}」タグが付いた記事・動画を、テーマを横断して一覧しています。`,
+  };
 }
 
 export default async function TagPage({

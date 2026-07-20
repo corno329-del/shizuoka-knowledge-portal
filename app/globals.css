@@ -106,3 +106,29 @@ body {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
+
+.theme-toggle .show-in-dark {
+  display: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  .theme-toggle .show-in-dark {
+    display: inline;
+  }
+  .theme-toggle .show-in-light {
+    display: none;
+  }
+}
+
+:root[data-theme="dark"] .theme-toggle .show-in-dark {
+  display: inline;
+}
+:root[data-theme="dark"] .theme-toggle .show-in-light {
+  display: none;
+}
+:root[data-theme="light"] .theme-toggle .show-in-dark {
+  display: none;
+}
+:root[data-theme="light"] .theme-toggle .show-in-light {
+  display: inline;
+}
