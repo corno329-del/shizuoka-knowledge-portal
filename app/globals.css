@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f6f4ef;
+  --paper-raised: #ffffff;
+  --ink: #2a2823;
+  --ink-soft: #6e6858;
+  --ink-faint: #948c78;
+  --line: #e1dcd0;
+  --line-strong: #cfc8b8;
+  --accent: #2e3d58;
+  --accent-soft: #e7ebf1;
+
+  --dot-hp_blog: #8b6a48;
+  --dot-mbp_column: #47766f;
+  --dot-mbp_interview: #7a5171;
+  --dot-mbp_profile: #7a6a9a;
+  --dot-youtube: #9a4c3c;
+  --dot-facebook: #45647f;
+
+  --font-serif: "Shippori Mincho", "Yu Mincho", "YuMincho", "Hiragino Mincho ProN", "Noto Serif JP", serif;
+  --font-sans: "Yu Gothic UI", "Yu Gothic", "Hiragino Kaku Gothic ProN", -apple-system, BlinkMacSystemFont, "Noto Sans JP", sans-serif;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-raised: var(--paper-raised);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-faint: var(--ink-faint);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --font-serif: var(--font-serif);
+  --font-sans: var(--font-sans);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #17160f;
+    --paper-raised: #1e1d15;
+    --ink: #ece7da;
+    --ink-soft: #a69e88;
+    --ink-faint: #756e5c;
+    --line: #34321f;
+    --line-strong: #47432a;
+    --accent: #9ab2d6;
+    --accent-soft: #232b39;
+
+    --dot-hp_blog: #c79e6e;
+    --dot-mbp_column: #7bb0a6;
+    --dot-mbp_interview: #c08cb4;
+    --dot-mbp_profile: #a89bd0;
+    --dot-youtube: #d18269;
+    --dot-facebook: #7fa0be;
+  }
+}
+
+:root[data-theme="dark"] {
+  --paper: #17160f;
+  --paper-raised: #1e1d15;
+  --ink: #ece7da;
+  --ink-soft: #a69e88;
+  --ink-faint: #756e5c;
+  --line: #34321f;
+  --line-strong: #47432a;
+  --accent: #9ab2d6;
+  --accent-soft: #232b39;
+
+  --dot-hp_blog: #c79e6e;
+  --dot-mbp_column: #7bb0a6;
+  --dot-mbp_interview: #c08cb4;
+  --dot-mbp_profile: #a89bd0;
+  --dot-youtube: #d18269;
+  --dot-facebook: #7fa0be;
+}
+
+:root[data-theme="light"] {
+  --paper: #f6f4ef;
+  --paper-raised: #ffffff;
+  --ink: #2a2823;
+  --ink-soft: #6e6858;
+  --ink-faint: #948c78;
+  --line: #e1dcd0;
+  --line-strong: #cfc8b8;
+  --accent: #2e3d58;
+  --accent-soft: #e7ebf1;
+
+  --dot-hp_blog: #8b6a48;
+  --dot-mbp_column: #47766f;
+  --dot-mbp_interview: #7a5171;
+  --dot-mbp_profile: #7a6a9a;
+  --dot-youtube: #9a4c3c;
+  --dot-facebook: #45647f;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  line-height: 1.7;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}

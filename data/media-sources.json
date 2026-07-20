@@ -1,0 +1,8 @@
+[
+  { "key": "hp_blog", "label": "経営応援ブログ", "baseUrl": "https://www.shiz-ks.com/" },
+  { "key": "mbp_column", "label": "マイベストプロ コラム", "baseUrl": "https://mbp-japan.com/shizuoka/shiz-ks/column/" },
+  { "key": "mbp_interview", "label": "マイベストプロ インタビュー", "baseUrl": "https://mbp-japan.com/shizuoka/shiz-ks/interview/" },
+  { "key": "mbp_profile", "label": "マイベストプロ プロフィール", "baseUrl": "https://mbp-japan.com/shizuoka/shiz-ks/" },
+  { "key": "youtube", "label": "YouTube", "baseUrl": "https://www.youtube.com/" },
+  { "key": "facebook", "label": "Facebook", "baseUrl": "https://www.facebook.com/corno329" }
+]

@@ -1,0 +1,11 @@
+[
+  { "id": "t1", "slug": "management-philosophy", "label": "経営理念", "description": "何のために経営するのか、という問いに関わる記事・動画への入口です。", "order": 1 },
+  { "id": "t2", "slug": "sales-growth", "label": "売上向上", "description": "売上や集客をどう伸ばすかについての記事・動画への入口です。", "order": 2 },
+  { "id": "t3", "slug": "cash-flow", "label": "資金繰り", "description": "資金繰りやキャッシュフローの管理についての記事・動画への入口です。", "order": 3 },
+  { "id": "t4", "slug": "organization", "label": "組織・採用", "description": "組織づくりや採用についての記事・動画への入口です。", "order": 4 },
+  { "id": "t5", "slug": "succession", "label": "事業承継・M&A", "description": "事業承継やM&Aについての記事・動画への入口です。", "order": 5 },
+  { "id": "t6", "slug": "ai-dx", "label": "AI・DX", "description": "生成AIや業務のデジタル化について、各媒体で語られている内容への入口です。", "order": 6 },
+  { "id": "t7", "slug": "founder-interview", "label": "経営者インタビュー", "description": "経営者本人の言葉で語られたインタビュー記事への入口です。", "order": 7 },
+  { "id": "t8", "slug": "consultants-view", "label": "コンサルの視点", "description": "経営コンサルタントとしての視点で書かれたコラム・記事への入口です。", "order": 8 },
+  { "id": "t9", "slug": "community", "label": "地域活動・音楽活動", "description": "地域活動や音楽活動など、経営以外の顔についての記事・動画への入口です。", "order": 9 }
+]
